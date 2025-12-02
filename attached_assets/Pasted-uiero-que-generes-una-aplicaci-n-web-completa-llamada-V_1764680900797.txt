@@ -1,0 +1,306 @@
+uiero que generes una aplicación web completa llamada VibeKit Business Edition, diseñada para ganar dinero online a través de:
+
+Afiliación
+
+Venta de plantillas
+
+Cursos digitales
+
+Funciones premium
+
+Marketplace
+
+Consultoría
+
+Contenido técnico sobre Vibe Coding
+
+La app debe estar construida con:
+
+Next.js (App Router)
+
+TailwindCSS
+
+React
+
+Context API
+
+LocalStorage para favoritos
+
+Diseño en tema oscuro estilo VSCode/Obsidian
+
+UI tipo dashboard profesional
+
+🎨 1. Diseño visual (muy importante)
+
+La estética debe seguir este estilo:
+
+Tema oscuro VSCode
+
+Sidebar lateral fija
+
+Topbar moderna
+
+Cards con bordes suaves y sombras
+
+Tipografías: Inter + JetBrains Mono
+
+Iconos: Heroicons + Emojis
+
+Efectos de vidrio (glassmorphism suave)
+
+Gradientes tipo cian → índigo
+
+Microanimaciones en hover
+
+Incluye:
+
+Layout principal (MainShell)
+
+Sidebar navegable
+
+Topbar con search (Ctrl+K)
+
+Paleta de comandos global
+
+Cards reutilizables
+
+PageHeader con iconos y descripciones
+
+📦 2. Estructura completa del proyecto
+
+Genera toda esta estructura:
+
+app/
+  layout.jsx
+  page.jsx
+  guides/page.jsx
+  tools/page.jsx
+  links/page.jsx
+  library/page.jsx
+  snippets/page.jsx
+  marketplace/page.jsx
+  courses/page.jsx
+  services/page.jsx
+  favorites/page.jsx
+  auth/login/page.jsx
+  auth/register/page.jsx
+  dashboard/page.jsx
+
+components/
+  layout/
+    Sidebar.jsx
+    Topbar.jsx
+    MainShell.jsx
+  ui/
+    SectionHeader.jsx
+    ResourceCard.jsx
+    Tag.jsx
+    FavoriteButton.jsx
+    PricingCard.jsx
+    CourseCard.jsx
+    TemplateCard.jsx
+  search/
+    CommandPalette.jsx
+
+context/
+  AppContext.jsx
+
+lib/
+  commands.js
+  affiliateLinks.js
+  templates.js
+  courses.js
+
+public/
+  logos
+  icons
+
+🧰 3. Funciones internas obligatorias
+
+Debes incluir:
+
+🔍 Buscador global (Ctrl+K)
+
+Con filtrado de:
+
+Guías
+
+Herramientas
+
+Plantillas
+
+Cursos
+
+Snippets
+
+⭐ Sistema de favoritos
+
+Usando localStorage
+Con icono estrella en cada card.
+
+🛒 Marketplace interno
+
+Con categorías:
+
+Plantillas (boilerplates)
+
+UI Kits
+
+Packs de prompts
+
+Mini apps generadas con IA
+
+Cada item tiene:
+
+Precio
+
+Descripción
+
+Tags
+
+CTA “Comprar” (no funcional todavía)
+
+🎓 Sección de cursos digitales
+
+Cada curso debe tener:
+
+Card visual
+
+Lenguaje del curso: “Vibe Coding”
+
+Bandera de dificultad (beginner/mid/pro)
+
+Precio
+
+Mini descripción
+
+💼 Página de servicios
+
+Ofrece:
+
+Creación de webs
+
+Creación de apps en 48h
+
+Acompañamiento 1:1
+
+Consultoría técnica
+
+Auditoría de proyectos
+
+💸 Enlaces de afiliados integrados
+
+Crea la librería /lib/affiliateLinks.js con:
+
+Vercel
+
+Supabase
+
+Hostinger
+
+DigitalOcean
+
+OpenAI
+
+Cursor
+
+Figma
+
+Icons8
+
+Firebase
+
+GitHub Copilot
+
+Todos con estructura:
+
+{
+  name,
+  url,
+  category,
+  description,
+  emoji
+}
+
+
+Cada enlace debe mostrarse con CTA estilo “Ir con un 20% de descuento” (placeholder).
+
+💰 Páginas de monetización
+
+Incluye:
+
+Página de precios
+
+3 planes: Free, Pro, Pro+ Business
+
+Botones “Comprar con Stripe” (placeholder)
+
+📚 4. Contenido de ejemplo para cada sección
+
+Incluye contenido demostrativo:
+
+Guías:
+
+Cómo hablar con el agente Vibe
+
+Cómo crear apps paso a paso
+
+Cómo generar componentes reutilizables
+
+Trucos avanzados
+
+Herramientas:
+
+Generador de manifest.json
+
+Conversor de colores
+
+Generador básico de README
+
+Recursos:
+
+Prompts Premium
+
+Paletas de color
+
+Checklists
+
+Flujos UI
+
+Snippets:
+
+Hooks React
+
+Next.js
+
+Supabase
+
+Scripts npm
+
+⚙️ 5. Requisitos técnicos
+
+Todo el código debe estar bien comentado.
+
+Cada página con su SectionHeader.
+
+Cada card debe tener un FavoriteButton.
+
+Todo debe ser modular, limpio y reutilizable.
+
+Debes dejar la app lista para subir a Vercel.
+
+No uses TypeScript (JavaScript solamente).
+
+🏁 6. Objetivo final
+
+Quiero que generes:
+
+✔ La app completa
+✔ Diseño listo para producción
+✔ Código funcional
+✔ Plantillas + cursos + marketplace
+✔ Sistema de afiliados integrado
+✔ Sistema de favoritos
+✔ Buscador global
+✔ Todas las páginas con ejemplo
+✔ Todo preparado para empezar el negocio inmediatamente
