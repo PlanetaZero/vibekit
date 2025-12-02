@@ -1,5 +1,6 @@
 import React from 'react';
 import { useLocation, Link } from 'wouter';
+import { Home, Book, Wrench, Link as LinkIcon, Library, Code2, ShoppingCart, GraduationCap, Briefcase, Star, Settings, LogOut } from "lucide-react";
 import { cn } from '@/lib/utils';
 import { navigation } from '@/lib/data';
 import vibeKitLogo from '@assets/generated_images/vibekit_logo_abstract_futuristic.png';

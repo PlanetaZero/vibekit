@@ -7,7 +7,8 @@ import { ArrowUpRight } from 'lucide-react';
 interface ResourceCardProps {
   item: {
     id: string;
-    title: string;
+    title?: string;
+    name?: string;
     description: string;
     tags?: string[];
     url?: string;
