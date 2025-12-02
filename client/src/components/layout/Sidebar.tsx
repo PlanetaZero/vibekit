@@ -64,18 +64,18 @@ export function Sidebar({ className }: SidebarProps) {
       </div>
 
       <div className="p-4 border-t border-sidebar-border bg-black/20">
-        <Link href="/auth/login">
+        <a href="/api/logout">
           <div className="flex items-center gap-3 p-2 rounded-md hover:bg-white/5 cursor-pointer transition-colors">
             <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-cyan-500 to-indigo-500 flex items-center justify-center text-xs font-bold text-white">
               VK
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-sm font-medium text-foreground truncate">Guest User</p>
-              <p className="text-xs text-muted-foreground truncate">Sign in to sync</p>
+              <p className="text-sm font-medium text-foreground truncate">Vibe User</p>
+              <p className="text-xs text-muted-foreground truncate">Click to sign out</p>
             </div>
             <LogOut className="w-4 h-4 text-muted-foreground" />
           </div>
-        </Link>
+        </a>
       </div>
     </div>
   );

@@ -3,6 +3,7 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { AppProvider } from "@/context/AppContext";
+import { useAuth } from "@/hooks/useAuth";
 import NotFound from "@/pages/not-found";
 
 import Dashboard from "@/pages/dashboard/page";
@@ -15,24 +16,29 @@ import Marketplace from "@/pages/marketplace/page";
 import Courses from "@/pages/courses/page";
 import Services from "@/pages/services/page";
 import Favorites from "@/pages/favorites/page";
-import Login from "@/pages/auth/login/page";
-import Register from "@/pages/auth/register/page";
+import Landing from "@/pages/landing/page";
 
 function Router() {
+  const { isAuthenticated, isLoading } = useAuth();
+
   return (
     <Switch>
-      <Route path="/" component={Dashboard} />
-      <Route path="/guides" component={Guides} />
-      <Route path="/tools" component={Tools} />
-      <Route path="/links" component={Links} />
-      <Route path="/library" component={LibraryPage} />
-      <Route path="/snippets" component={Snippets} />
-      <Route path="/marketplace" component={Marketplace} />
-      <Route path="/courses" component={Courses} />
-      <Route path="/services" component={Services} />
-      <Route path="/favorites" component={Favorites} />
-      <Route path="/auth/login" component={Login} />
-      <Route path="/auth/register" component={Register} />
+      {isLoading || !isAuthenticated ? (
+        <Route path="/" component={Landing} />
+      ) : (
+        <>
+          <Route path="/" component={Dashboard} />
+          <Route path="/guides" component={Guides} />
+          <Route path="/tools" component={Tools} />
+          <Route path="/links" component={Links} />
+          <Route path="/library" component={LibraryPage} />
+          <Route path="/snippets" component={Snippets} />
+          <Route path="/marketplace" component={Marketplace} />
+          <Route path="/courses" component={Courses} />
+          <Route path="/services" component={Services} />
+          <Route path="/favorites" component={Favorites} />
+        </>
+      )}
       <Route component={NotFound} />
     </Switch>
   );
