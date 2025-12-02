@@ -136,21 +136,21 @@ export const tools = [
     title: "Manifest Generator",
     description: "Generate web app manifests for PWA support instantly.",
     category: "PWA",
-    icon: "📜"
+    emoji: "📜"
   },
   {
     id: "tool-2",
     title: "Color Converter",
     description: "Convert between HEX, RGB, HSL and CMYK.",
     category: "Design",
-    icon: "🎨"
+    emoji: "🎨"
   },
   {
     id: "tool-3",
     title: "README Generator",
     description: "Create professional README.md files for your GitHub projects.",
     category: "Documentation",
-    icon: "📝"
+    emoji: "📝"
   }
 ];
 
