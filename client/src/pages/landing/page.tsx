@@ -27,13 +27,6 @@ export default function Landing() {
           <div className="flex gap-4 justify-center">
             <Button 
               size="lg" 
-              className="bg-primary hover:bg-primary/90 text-primary-foreground"
-              onClick={() => window.location.href = "/api/login"}
-            >
-              Get Started Free
-            </Button>
-            <Button 
-              size="lg" 
               variant="outline"
               className="border-primary/30 hover:bg-primary/10"
             >
@@ -84,14 +77,7 @@ export default function Landing() {
       <div className="max-w-4xl mx-auto px-6 py-20 text-center">
         <div className="glass-card p-12 rounded-2xl border border-primary/20">
           <h2 className="text-3xl font-bold mb-4">Ready to start building?</h2>
-          <p className="text-muted-foreground mb-8">Join the Vibe Coding community today.</p>
-          <Button 
-            size="lg"
-            className="bg-primary hover:bg-primary/90 text-primary-foreground"
-            onClick={() => window.location.href = "/api/login"}
-          >
-            Sign in to Continue
-          </Button>
+          <p className="text-muted-foreground">Join the Vibe Coding community today.</p>
         </div>
       </div>
     </div>
